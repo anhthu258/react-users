@@ -77,6 +77,21 @@ select {
   margin: 0;
 }
 /* ---------- Button Styling ---------- */
+.likes{
+  display: flex;
+  justify-content: space-evenly;
+  color: var(--text-color-light);
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  background-color: var(--green);
+  transition: 0.3s;
+  border-radius: 8px;
+  width: auto;
+  min-width: 120px;
+  box-shadow: 0 2px 8px hsla(0, 0%, 0%, 0.08);
+}
+
 button {
   color: var(--white);
   font-weight: 500;
